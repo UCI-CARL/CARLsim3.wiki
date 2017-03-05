@@ -1,4 +1,4 @@
-In an attempt to present a consistent organization and style to the documentation, here are a list of conventions that should be followed for the User Guide and the Tutorial. For more information on creating Tutorials, please see [Writing a Tutorial](https://github.com/UCI-CARL/CARLsim/wiki/Writing-a-Tutorial)
+In an attempt to present a consistent organization and style to the documentation, here are a list of conventions that should be followed for the User Guide and the Tutorial. For more information on creating Tutorials, please see [Writing a Tutorial](https://github.com/UCI-CARL/CARLsim3/wiki/Writing-a-Tutorial)
 
 ### Doxygen-Generated Documentation Style Guide
 * When referring to file folders/directories, use the word 'directory'
